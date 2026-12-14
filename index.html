@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mix quiz test">
+<meta name="theme-color" content="#231815">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Noto+Serif+Display:ital,wdth,wght@0,62.5..100,300..600;1,62.5..100,300..600&display=swap">
+<title>Mix quiz test</title>
+<meta name="claude:search" content="Ứng dụng ôn thi học phần Luật sư tư vấn doanh nghiệp (LS 3.4) của Học viện Tư pháp. Người học đọc bài theo 10 chuyên đề, luyện flashcard, trắc nghiệm, đúng/sai, nối cặp, tình huống và thi thử, có lộ trình 14 ngày và sổ lỗi sai. Giao diện kiểu tạp chí với nền giấy kem, dải thư mục màu nâu, đỏ rượu, xanh và hình ký họa khắc mực xanh.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="#/" class="brand">Luật sư <em>tư vấn</em><small>LS 3.4</small></a>
+  <nav>
+    <a href="#/">Tổng quan</a>
+    <a href="#/plan">Lộ trình 14 ngày</a>
+    <a href="#/review">Ôn hôm nay</a>
+    <a href="#/exam">Thi thử</a>
+    <a href="#/mistakes">Sổ lỗi sai</a>
+    <a href="#/laws">Căn cứ pháp lý</a>
+  </nav>
+  <div class="stats" id="stats"></div>
+  <a href="#/" class="me" title="Ms.Celine"><img src="img/avatar.jpg" alt="Ảnh đại diện Ms.Celine"><span>Ms.Celine</span></a>
+</header>
+<main id="app"></main>
+<div id="toast"></div>
+
+<!-- Dữ liệu bài học: mỗi chuyên đề một file -->
+<script src="data/laws.js"></script>
+<script src="data/m01-ky-nang.js"></script>
+<script src="data/m02-thanh-lap.js"></script>
+<script src="data/m03-von.js"></script>
+<script src="data/m04-chuyen-nhuong.js"></script>
+<script src="data/m05-quan-tri.js"></script>
+<script src="data/m06-dau-tu.js"></script>
+<script src="data/m07-ma.js"></script>
+<script src="data/m08-hop-dong.js"></script>
+<script src="data/m09-tranh-chap.js"></script>
+<script src="data/m10-dat-dai-thue.js"></script>
+<script src="data/exams.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
